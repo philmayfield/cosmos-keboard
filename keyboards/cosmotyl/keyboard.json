@@ -39,7 +39,7 @@
             "GP9"
         ]
     },
-    "diode_direction": "ROW2COL",
+    "diode_direction": "COL2ROW",
     "ws2812": {
         "pin": "GP2",
         "driver": "vendor"
